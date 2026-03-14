@@ -1,0 +1,94 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #d4a373; /* Tono madera del logo */
+    --light: #f8f9fa;
+    --text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: var(--text);
+    background-color: var(--light);
+}
+
+header {
+    background: white;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    height: 50px;
+}
+
+.hero {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.product-image {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+h1 { margin: 1rem 0 0.5rem; color: var(--primary); }
+.tagline { color: #666; font-style: italic; }
+
+.details { padding: 1rem 2rem; }
+ul { list-style: none; padding: 0; }
+li { margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative; }
+li::before { content: "✔"; position: absolute; left: 0; color: var(--accent); }
+
+.pricing {
+    background: white;
+    padding: 2rem 1rem;
+    border-top: 1px solid #ddd;
+}
+
+.price-card {
+    max-width: 400px;
+    margin: 0 auto;
+    border: 2px solid var(--accent);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.total {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.cta-button {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+    background: var(--accent);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 2rem;
+    color: #888;
+}
